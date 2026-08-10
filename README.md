@@ -49,3 +49,7 @@ Learned GitHub Basics.
 Day 2 
 
 Created my first Repository.
+
+Day 3
+
+Installed Git and VS Code. Cloned my repository to my computer
